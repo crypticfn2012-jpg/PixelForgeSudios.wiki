@@ -7,16 +7,16 @@ It's a fast-paced freebuilding game inspired by the building mechanics of games 
 Status:  In Development
 
 ## Current Development
-Player movement
-Sprinting
-Jumping
-Mouse look
-Character animations
-Main menu
-Lobby
-Settings
-UI
-Building system
-Building editing
-Weapons
-Multiplayer
+-Player movement
+-Sprinting
+-Jumping
+-Mouse look
+-Character animations
+-Main menu
+-Lobby
+-Settings
+-UI
+-Building system
+-Building editing
+-Weapons
+-Multiplayer
