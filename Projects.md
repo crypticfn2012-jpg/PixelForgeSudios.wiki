@@ -1,29 +1,26 @@
 PixelForge Studios develops browser games, focusing on improving existing projects while experimenting with smaller games and new ideas.
 
-Penguin Plunge
+## FuryFire
 
-Status: Released — ongoing development.
+**Status:** Nearing completion — ongoing development.
 
-Penguin Plunge is our main project: a multiplayer browser party game inspired by Fall Guys. Development is focused on improving the game, fixing bugs, refining gameplay, and adding further improvements.
+FuryFire is a retro-inspired FPS influenced by classic shooters like DOOM. The game focuses on fast-paced combat, weapon-based gameplay, and an old-school shooter atmosphere. Development is focused on polishing gameplay, fixing bugs, refining combat, and preparing the game for release.
 
-[Play Penguin Plunge](https://penguin-plunge-bfe15.web.app/)
+**[Not currently out](https://crypticfn2012-jpg.github.io/PixelForgeSudios/)**
 
-[YouTube](https://www.youtube.com/@penguinplungeofficial)
+FuryFire is not publicly playable yet, but development is close to completion.
 
-[Discord](https://discord.gg/vaxBhvxuWr)
+## StackShift
 
-StackShift
-
-Status: Playable.
+**Status:** Playable.
 
 StackShift is a smaller browser game about stacking and packing parcels efficiently. Players arrange parcels, load a van, and try to achieve a higher score.
 
-[Play StackShift](https://crypticfn2012-jpg.github.io/StackShift/)
+**[Play StackShift](https://crypticfn2012-jpg.github.io/StackShift/)**
 
-[GitHub Repository](https://github.com/crypticfn2012-jpg/StackShift)
 
-Future Projects
+## Future Projects
 
-Alongside Penguin Plunge updates, PixelForge Studios will continue experimenting with smaller browser games and new ideas. These projects allow the studio to try different gameplay concepts without taking focus away from Penguin Plunge.
+Alongside updates to existing games, PixelForge Studios will continue experimenting with smaller browser games and new ideas. These projects allow the studio to try different gameplay concepts while continuing to develop and improve its current projects.
 
 New projects and updates will be shared as development progresses.
