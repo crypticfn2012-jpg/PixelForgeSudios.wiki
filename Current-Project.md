@@ -1,31 +1,21 @@
-Penguin Plunge is PixelForge Studios' main project. It's a browser-based multiplayer party game inspired by games like Fall Guys, where players compete in fun, chaotic challenges.
+Stack Shift is PixelForge Studios' main project. It's a casual browser-based puzzle game where players solve delivery challenges by arranging and moving packages into the correct positions. It's easy to pick up, but each level puts your problem-solving skills to the test.
 
-Status: Released — ongoing development and improvements.
+**Status:** Released — ongoing development and improvements.
 
-Current Development
+## Current Development
 
-The main focus is improving the existing game and building on what's already there.
+The main focus is improving Stack Shift and building on the existing game.
 
-Improving gameplay and player movement
+- Refining puzzle mechanics and gameplay
+- Improving level design and difficulty progression
+- Fixing bugs and improving stability
+- Updating visuals, menus, and the user interface
+- Improving performance and browser compatibility
+- Expanding existing features and adding new content
+- Making the game more enjoyable for both casual players and puzzle fans
 
-Fixing bugs and improving stability
+## Play the Game
 
-Improving visuals, maps, and environments
+[[Play Stack Shift](https://crypticfn2012-jpg.github.io/StackShift/)](https://crypticfn2012-jpg.github.io/StackShift/)
 
-Updating the user interface and menus
-
-Improving multiplayer and overall game performance
-
-Expanding and refining existing features
-
-Adding new content and improvements over time
-
-Play the Game
-
-[Play Penguin Plunge](https://penguin-plunge-bfe15.web.app/)
-
-[Official YouTube Channel](https://www.youtube.com/@penguinplungeofficial)
-
-[Join the Discord](https://discord.gg/vaxBhvxuWr)
-
-Penguin Plunge is the studio's primary focus, with updates and improvements taking priority over starting another large project.
+Stack Shift is now PixelForge Studios' primary focus, with development centred on improving the game, polishing the experience, and introducing new content over time.
