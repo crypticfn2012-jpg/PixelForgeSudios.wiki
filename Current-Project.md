@@ -1,10 +1,12 @@
-Stack Shift is PixelForge Studios' main project. It's a casual browser-based puzzle game where players solve delivery challenges by arranging and moving packages into the correct positions. It's easy to pick up, but each level puts your problem-solving skills to the test.
+Stack Shift is PixelForge Studios' main project, alongside FuryFire, a retro-style first-person shooter currently nearing completion.
+
+## Stack Shift
+
+Stack Shift is a casual browser-based puzzle game built around fun delivery challenges. Players arrange and move packages into the correct positions, with increasingly challenging puzzles that test their planning and problem-solving skills.
 
 **Status:** Released — ongoing development and improvements.
 
-## Current Development
-
-The main focus is improving Stack Shift and building on the existing game.
+### Current Development
 
 - Refining puzzle mechanics and gameplay
 - Improving level design and difficulty progression
@@ -12,10 +14,26 @@ The main focus is improving Stack Shift and building on the existing game.
 - Updating visuals, menus, and the user interface
 - Improving performance and browser compatibility
 - Expanding existing features and adding new content
-- Making the game more enjoyable for both casual players and puzzle fans
 
-## Play the Game
+**Play the Game:** [[Play Stack Shift](https://crypticfn2012-jpg.github.io/StackShift/)](https://crypticfn2012-jpg.github.io/StackShift/)
 
-[[Play Stack Shift](https://crypticfn2012-jpg.github.io/StackShift/)](https://crypticfn2012-jpg.github.io/StackShift/)
+## FuryFire
 
-Stack Shift is now PixelForge Studios' primary focus, with development centred on improving the game, polishing the experience, and introducing new content over time.
+FuryFire is a retro-inspired first-person shooter influenced by classic shooters like DOOM. It focuses on fast-paced combat, weapon-based gameplay, hostile enemies, and an old-school atmosphere.
+
+**Status:** Nearing completion — final improvements and development ongoing. The game is not publicly playable yet.
+
+### Current Development
+
+- Polishing combat and enemy behaviour
+- Balancing difficulty and progression
+- Improving controls and gameplay feel
+- Refining levels and environments
+- Fixing bugs and improving stability
+- Preparing the game for release
+
+**View the Project:** [[FuryFire on GitHub](https://github.com/crypticfn2012-jpg/FuryFire)](https://github.com/crypticfn2012-jpg/FuryFire)
+
+## Our Focus
+
+PixelForge Studios is focused on developing and improving its existing games rather than constantly starting new projects. Stack Shift is available to play now, while FuryFire is approaching completion as our next major project.
