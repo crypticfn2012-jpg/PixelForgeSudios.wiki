@@ -32,7 +32,7 @@ FuryFire is a retro-inspired first-person shooter influenced by classic shooters
 - Fixing bugs and improving stability
 - Preparing the game for release
 
-**View the Project:** [[FuryFire on GitHub](https://github.com/crypticfn2012-jpg/FuryFire)](https://github.com/crypticfn2012-jpg/FuryFire)
+**View the Project:** [FuryFire on GitHub](https://github.com/crypticfn2012-jpg/FuryFire)](https://github.com/crypticfn2012-jpg/FuryFire)
 
 ## Our Focus
 
