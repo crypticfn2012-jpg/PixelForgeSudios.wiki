@@ -15,7 +15,7 @@ Stack Shift is a casual browser-based puzzle game built around fun delivery chal
 - Improving performance and browser compatibility
 - Expanding existing features and adding new content
 
-**Play the Game:** [[Play Stack Shift](https://crypticfn2012-jpg.github.io/StackShift/)](https://crypticfn2012-jpg.github.io/StackShift/)
+**Play the Game:** [Play Stack Shift](https://crypticfn2012-jpg.github.io/StackShift/)
 
 ## FuryFire
 
@@ -32,7 +32,7 @@ FuryFire is a retro-inspired first-person shooter influenced by classic shooters
 - Fixing bugs and improving stability
 - Preparing the game for release
 
-**View the Project:** [FuryFire on GitHub](https://github.com/crypticfn2012-jpg/FuryFire)](https://github.com/crypticfn2012-jpg/FuryFire)
+**View the Project:** [FuryFire is not currently out](https://crypticfn2012-jpg.github.io/PixelForgeSudios/)
 
 ## Our Focus
 
